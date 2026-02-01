@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./form.css">
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+    <form action="" >
+        <fieldset>
+            <legend>Personal details</legend>
+      <table >
+        <tr>
+          <td><label>First Name:</label></td>
+          <td>
+            <input type="text" name="name" placeholder="enter first name" required  autocomplete="off"/>
+            <p>enter a name</p>
+          </td>
+        </tr>
+        <tr>
+          <td><label>Surname:</label></td>
+          <td><input type="text" name="surname" placeholder="enter surname" required autocomplete="off"/>
+          <p>enter surname</p>
+          </td>
+        </tr>
+        <tr>
+          <td><label>Mobile Number:</label></td>
+          <td><input type="tel" name="mob" placeholder="enter mobile number" min="12000" max="65535" required autocomplete="off"/>
+          <p>phone number</p></td>
+        </tr>
+        <tr>
+          <td><label>Email:</label></td>
+          <td>
+            <input
+              type="email"
+              name="email"
+              placeholder="enter e-mail"
+              required autocomplete="off"
+            />
+            <p>enter email</p>
+             <img class="valid" src="./mark.png" alt="url not found" width="20px" height="20px">
+            <img class="invalid" src="./cancel.png" alt="img not found" width="16px" height="16px">
+          </td>
+        </tr>
+        <tr>
+          <td><label>Password:</label></td>
+          <td>
+            <input
+              type="password"
+              name="password"
+              required
+              placeholder="enter password"
+            />
+          
+          </td>
+        </tr>
+        <tr>
+          <td><label>Confirm Password:</label></td>
+          <td>
+            <input
+              type="password"
+              name="password"
+              placeholder="enter a password"
+              required
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label>DOB:</label></td>
+          <td><input type="date" name="date" /></td>
+        </tr>
+        <tr><td><label>Age:</label></td>
+        <td><input type="number" min="18" max="50">
+          <img class="in-age" src="./mark.png" alt="img not found" width="20" height="20px">
+          <img class="out-age" src="./cancel.png" alt="img not found" width="18px" height="18px">
+        </td></tr>
+        <tr>
+          <td><label>Gender:</label></td>
+          <td>
+            <input type="radio" name="gender" value="male" /><span>Male</span>&nbsp;
+            <input type="radio" name="gender" value="female" /><span>Female</span>&nbsp;
+            <input type="radio" name="gender" value="transgender" /><span>Others</span>&nbsp;
+          </td>
+        </tr>
+        <tr>
+            <td><label>Select Country:</label></td>
+            <td><select name="Country">
+                <option value="">NONE</option>
+                <option value="india">INDIA</option>
+                <option value="russia">RUSSIA</option>
+                <option value="japan">JAPAN</option>
+                <option value="america">AMERICA</option>
+            </td>
+        </tr>
+        <tr>
+            <td><label>Upload Picture:</label></td>
+            <td><input type="file"></td>
+        </tr>
+        <tr>
+            <td colspan="2" align="center"><input type="reset"></td>
+        </tr>
+    </table>
+</fieldset>
+        <fieldset>
+            <legend>Course Details</legend>
+        <table>
+        <tr>
+            <td><label>Select Course:</label></td>
+            <td><select name="Course">
+                <option value="">NONE</option>
+                <option value="full stack java with web development">FSWD</option>
+                <option value="datascience">DS</option>
+            </td>
+        </tr>
+        <tr>
+            <td><label>Delivery Mode:</label></td>
+            <td>
+                <input type="radio" name="mode" value="online"><span>ONLINE</span>&nbsp;
+                <input type="radio" name="mode" value="offline"><span>OFFLINE</span>
+            </td>
+        </tr>
+        <tr>
+            <td><label>Comments:</label></td>
+            <td><textarea cols="30" rows="5" placeholder="comments"></textarea></td>
+        </tr>
+        <tr>
+          <td colspan="2" align="center"><input type="submit" /></td>
+        </tr>
+      </table>
+      </fieldset>
+    </form>
+  </body>
+</html>
